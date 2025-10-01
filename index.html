@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+<body>
+
+    <input type="password"> <button class="eyeBtn">👁️</button>
+  
+    <script>
+       let eyeBtn = document.querySelector('.eyeBtn')
+       let passwordInput = document.querySelector('input')
+       eyeBtn.addEventListener('click', function(){
+         if(passwordInput.type == 'password'){
+           passwordInput.type = 'text'
+           eyeBtn.innerText = '👁️‍🗨️'
+         }
+         else{
+          passwordInput.type = 'password'
+          eyeBtn.innerText = '👁️'
+         }
+       })
+       
+       
+      
+    </script>
+</body>
+</html>
